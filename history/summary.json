@@ -10,10 +10,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 335,
-    "timeDay": 152,
-    "timeWeek": 201,
-    "timeMonth": 152,
+    "time": 334,
+    "timeDay": 88,
+    "timeWeek": 155,
+    "timeMonth": 151,
     "timeYear": 353,
     "dailyMinutesDown": {}
   },
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 206,
-    "timeDay": 305,
-    "timeWeek": 211,
-    "timeMonth": 186,
+    "timeDay": 195,
+    "timeWeek": 210,
+    "timeMonth": 188,
     "timeYear": 168,
     "dailyMinutesDown": {
       "2026-02-10": 28,
@@ -51,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 200,
-    "timeDay": 138,
-    "timeWeek": 204,
-    "timeMonth": 193,
+    "timeDay": 133,
+    "timeWeek": 200,
+    "timeMonth": 192,
     "timeYear": 163,
     "dailyMinutesDown": {
       "2026-02-10": 27,
@@ -65,16 +65,16 @@
     "url": "https://hostinger.krea.edu.in",
     "icon": "https://icons.duckduckgo.com/ip3/hostinger.krea.edu.in.ico",
     "slug": "main-website-webserver",
-    "status": "up",
+    "status": "down",
     "uptime": "99.64%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.33%",
     "time": 1252,
-    "timeDay": 1003,
-    "timeWeek": 1064,
-    "timeMonth": 1075,
+    "timeDay": 1039,
+    "timeWeek": 1075,
+    "timeMonth": 1079,
     "timeYear": 1252,
     "dailyMinutesDown": {
       "2026-08-08": 102,
@@ -121,7 +121,7 @@
       "2026-10-21": 46,
       "2026-10-22": 34,
       "2026-10-25": 16,
-      "2026-12-06": 3
+      "2026-12-06": 0
     }
   },
   {
@@ -136,10 +136,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 655,
-    "timeDay": 353,
-    "timeWeek": 687,
-    "timeMonth": 637,
-    "timeYear": 671,
+    "timeDay": 951,
+    "timeWeek": 644,
+    "timeMonth": 658,
+    "timeYear": 670,
     "dailyMinutesDown": {
       "2026-07-22": 30
     }
