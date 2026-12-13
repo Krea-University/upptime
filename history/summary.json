@@ -45,7 +45,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/erp.krea.edu.in.ico",
     "slug": "erp-frontend",
     "status": "up",
-    "uptime": "99.98%",
+    "uptime": "99.99%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -65,15 +65,15 @@
     "url": "https://hostinger.krea.edu.in",
     "icon": "https://icons.duckduckgo.com/ip3/hostinger.krea.edu.in.ico",
     "slug": "main-website-webserver",
-    "status": "down",
+    "status": "up",
     "uptime": "99.65%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.42%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.93%",
     "uptimeYear": "99.34%",
     "time": 1248,
-    "timeDay": 1071,
-    "timeWeek": 1067,
+    "timeDay": 1075,
+    "timeWeek": 1069,
     "timeMonth": 1068,
     "timeYear": 1248,
     "dailyMinutesDown": {
@@ -122,7 +122,7 @@
       "2026-10-22": 34,
       "2026-10-25": 16,
       "2026-12-10": 21,
-      "2026-12-13": 0
+      "2026-12-13": 8
     }
   },
   {
