@@ -65,14 +65,14 @@
     "url": "https://hostinger.krea.edu.in",
     "icon": "https://icons.duckduckgo.com/ip3/hostinger.krea.edu.in.ico",
     "slug": "main-website-webserver",
-    "status": "up",
+    "status": "down",
     "uptime": "99.66%",
-    "uptimeDay": "95.51%",
-    "uptimeWeek": "99.15%",
-    "uptimeMonth": "99.80%",
+    "uptimeDay": "95.71%",
+    "uptimeWeek": "99.18%",
+    "uptimeMonth": "99.81%",
     "uptimeYear": "99.35%",
     "time": 1247,
-    "timeDay": 1069,
+    "timeDay": 1058,
     "timeWeek": 1073,
     "timeMonth": 1069,
     "timeYear": 1243,
@@ -122,7 +122,7 @@
       "2026-10-25": 16,
       "2026-12-10": 21,
       "2026-12-13": 24,
-      "2026-12-14": 40
+      "2026-12-14": 37
     }
   },
   {
