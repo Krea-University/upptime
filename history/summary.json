@@ -67,14 +67,14 @@
     "slug": "main-website-webserver",
     "status": "up",
     "uptime": "99.67%",
-    "uptimeDay": "95.90%",
-    "uptimeWeek": "97.81%",
+    "uptimeDay": "95.97%",
+    "uptimeWeek": "97.82%",
     "uptimeMonth": "99.31%",
     "uptimeYear": "99.36%",
     "time": 1234,
-    "timeDay": 1080,
-    "timeWeek": 1095,
-    "timeMonth": 1089,
+    "timeDay": 1067,
+    "timeWeek": 1096,
+    "timeMonth": 1090,
     "timeYear": 1226,
     "dailyMinutesDown": {
       "2026-08-11": 169,
@@ -126,7 +126,7 @@
       "2026-12-18": 46,
       "2026-12-20": 59,
       "2026-12-21": 20,
-      "2026-12-22": 39
+      "2026-12-22": 38
     }
   },
   {
