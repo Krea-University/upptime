@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 332,
-    "timeDay": 82,
-    "timeWeek": 161,
+    "timeDay": 0,
+    "timeWeek": 165,
     "timeMonth": 147,
-    "timeYear": 351,
+    "timeYear": 352,
     "dailyMinutesDown": {}
   },
   {
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 203,
-    "timeDay": 124,
-    "timeWeek": 166,
-    "timeMonth": 181,
+    "timeDay": 0,
+    "timeWeek": 171,
+    "timeMonth": 180,
     "timeYear": 167,
     "dailyMinutesDown": {
       "2026-02-10": 28,
@@ -51,10 +51,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 197,
-    "timeDay": 86,
-    "timeWeek": 167,
-    "timeMonth": 166,
-    "timeYear": 162,
+    "timeDay": 0,
+    "timeWeek": 163,
+    "timeMonth": 163,
+    "timeYear": 161,
     "dailyMinutesDown": {
       "2026-02-10": 27,
       "2026-04-09": 28
@@ -65,15 +65,15 @@
     "url": "https://hostinger.krea.edu.in",
     "icon": "https://icons.duckduckgo.com/ip3/hostinger.krea.edu.in.ico",
     "slug": "main-website-webserver",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "94.17%",
-    "uptimeWeek": "97.41%",
+    "uptimeDay": "94.35%",
+    "uptimeWeek": "97.44%",
     "uptimeMonth": "99.09%",
     "uptimeYear": "99.37%",
     "time": 1233,
-    "timeDay": 1078,
-    "timeWeek": 1091,
+    "timeDay": 1083,
+    "timeWeek": 1095,
     "timeMonth": 1090,
     "timeYear": 1224,
     "dailyMinutesDown": {
@@ -127,7 +127,7 @@
       "2026-12-20": 59,
       "2026-12-21": 20,
       "2026-12-22": 71,
-      "2026-12-23": 65
+      "2026-12-23": 62
     }
   },
   {
@@ -143,9 +143,9 @@
     "uptimeYear": "99.99%",
     "time": 657,
     "timeDay": 430,
-    "timeWeek": 433,
-    "timeMonth": 621,
-    "timeYear": 667,
+    "timeWeek": 445,
+    "timeMonth": 631,
+    "timeYear": 668,
     "dailyMinutesDown": {
       "2026-07-22": 30
     }
