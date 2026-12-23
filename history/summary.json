@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 332,
-    "timeDay": 0,
-    "timeWeek": 165,
+    "timeDay": 133,
+    "timeWeek": 160,
     "timeMonth": 147,
-    "timeYear": 352,
+    "timeYear": 351,
     "dailyMinutesDown": {}
   },
   {
@@ -28,10 +28,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 203,
-    "timeDay": 0,
-    "timeWeek": 171,
-    "timeMonth": 180,
+    "time": 202,
+    "timeDay": 129,
+    "timeWeek": 165,
+    "timeMonth": 178,
     "timeYear": 167,
     "dailyMinutesDown": {
       "2026-02-10": 28,
@@ -50,10 +50,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 197,
-    "timeDay": 0,
-    "timeWeek": 163,
-    "timeMonth": 163,
+    "time": 196,
+    "timeDay": 136,
+    "timeWeek": 159,
+    "timeMonth": 162,
     "timeYear": 161,
     "dailyMinutesDown": {
       "2026-02-10": 27,
@@ -65,15 +65,15 @@
     "url": "https://hostinger.krea.edu.in",
     "icon": "https://icons.duckduckgo.com/ip3/hostinger.krea.edu.in.ico",
     "slug": "main-website-webserver",
-    "status": "down",
+    "status": "up",
     "uptime": "99.67%",
-    "uptimeDay": "94.35%",
-    "uptimeWeek": "97.44%",
+    "uptimeDay": "94.31%",
+    "uptimeWeek": "97.43%",
     "uptimeMonth": "99.09%",
     "uptimeYear": "99.37%",
     "time": 1233,
-    "timeDay": 1083,
-    "timeWeek": 1095,
+    "timeDay": 1075,
+    "timeWeek": 1094,
     "timeMonth": 1090,
     "timeYear": 1224,
     "dailyMinutesDown": {
@@ -127,7 +127,7 @@
       "2026-12-20": 59,
       "2026-12-21": 20,
       "2026-12-22": 71,
-      "2026-12-23": 62
+      "2026-12-23": 63
     }
   },
   {
@@ -141,11 +141,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 657,
-    "timeDay": 430,
-    "timeWeek": 445,
-    "timeMonth": 631,
-    "timeYear": 668,
+    "time": 658,
+    "timeDay": 844,
+    "timeWeek": 561,
+    "timeMonth": 652,
+    "timeYear": 669,
     "dailyMinutesDown": {
       "2026-07-22": 30
     }
